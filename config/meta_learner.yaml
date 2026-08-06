@@ -1,0 +1,52 @@
+# ── Meta-Learner Configuration ────────────────────────────────────────
+# This governs how the meta-learner is trained and evaluated.
+
+meta_learner:
+
+  # Which meta-learner implementation to use.
+  # Options: "RandomForestMetaLearner" | "NeuralNetMetaLearner"
+  type: RandomForestMetaLearner
+
+  # Parameters forwarded to the underlying sklearn RandomForestClassifier
+  params:
+    n_estimators: 200
+    max_depth: null          # None → grow fully
+    min_samples_split: 2
+    random_state: 42
+    n_jobs: -1
+
+  # Cross-validation strategy for the meta-learner itself
+  # (Leave-One-Dataset-Out is approximated by stratified k-fold on the meta-dataset)
+  cv_folds: 5
+
+  # Primary metric used to determine best algorithm per dataset
+  # Also used to evaluate meta-learner accuracy
+  # Options: "balanced_accuracy" | "roc_auc" | "f1_macro"
+  metric: balanced_accuracy
+
+  # Maximum number of samples to use per dataset during benchmarking.
+  # Datasets larger than this are sub-sampled to control runtime.
+  max_samples_per_dataset: 5000
+
+  # TabPFN has a hard cap on samples — skip it for large datasets
+  tabpfn_max_samples: 1000
+
+  # Number of cross-validation folds used when benchmarking each algorithm
+  benchmark_cv_folds: 5
+
+# ── Landmarking Configuration ─────────────────────────────────────────
+landmarking:
+  # Maximum rows used during landmarking (speed control)
+  max_samples: 2000
+  cv_folds: 3
+
+# ── Artifact Paths ────────────────────────────────────────────────────
+paths:
+  # Where to write the collected meta-dataset
+  meta_dataset: artifacts/meta_dataset.csv
+  # Where to save the trained meta-learner
+  meta_learner_model: artifacts/meta_learner.joblib
+  # Where to cache raw benchmark results
+  benchmark_cache: artifacts/benchmark_cache/
+  # Where to log run outputs
+  logs: artifacts/logs/

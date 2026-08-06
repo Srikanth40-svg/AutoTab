@@ -1,0 +1,4 @@
+[console_scripts]
+autotab-build = scripts.build_meta_dataset:main
+autotab-recommend = scripts.recommend:main
+autotab-train = scripts.train_meta_learner:main

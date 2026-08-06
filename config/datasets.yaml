@@ -1,0 +1,159 @@
+# ── datasets registered for the meta-learning benchmark ───────────────
+# Each entry defines:
+#   id     : dataset identifier (OpenML dataset id OR UCI URL slug)
+#   source : "openml" | "uci"
+#   task   : "classification" (regression support planned)
+#   name   : human-readable label for logging/reporting
+
+datasets:
+
+  # ── OpenML Classification Datasets ────────────────────────────────
+  - id: 31          # credit-g
+    source: openml
+    task: classification
+    name: credit-g
+
+  - id: 37          # diabetes
+    source: openml
+    task: classification
+    name: diabetes
+
+  - id: 40          # sonar
+    source: openml
+    task: classification
+    name: sonar
+
+  - id: 54          # vehicle
+    source: openml
+    task: classification
+    name: vehicle
+
+  - id: 1462        # banknote-authentication
+    source: openml
+    task: classification
+    name: banknote-authentication
+
+  - id: 1464        # blood-transfusion-service-center
+    source: openml
+    task: classification
+    name: blood-transfusion
+
+  - id: 1480        # ilpd
+    source: openml
+    task: classification
+    name: ilpd
+
+  - id: 1487        # ozone-level-8hr
+    source: openml
+    task: classification
+    name: ozone-8hr
+
+  - id: 1489        # phoneme
+    source: openml
+    task: classification
+    name: phoneme
+
+  - id: 1494        # qsar-biodeg
+    source: openml
+    task: classification
+    name: qsar-biodeg
+
+  - id: 1497        # wall-robot-navigation
+    source: openml
+    task: classification
+    name: wall-robot
+
+  - id: 1501        # semeion
+    source: openml
+    task: classification
+    name: semeion
+
+  - id: 4134        # madelon
+    source: openml
+    task: classification
+    name: madelon
+
+  - id: 40499       # texture
+    source: openml
+    task: classification
+    name: texture
+
+  - id: 40668       # connect-4
+    source: openml
+    task: classification
+    name: connect-4
+
+  - id: 40685       # glass
+    source: openml
+    task: classification
+    name: glass
+
+  - id: 40691       # wine-quality-white
+    source: openml
+    task: classification
+    name: wine-white
+
+  - id: 40701       # churn
+    source: openml
+    task: classification
+    name: churn
+
+  - id: 40975       # car
+    source: openml
+    task: classification
+    name: car
+
+  - id: 40978       # internet-advertisements
+    source: openml
+    task: classification
+    name: internet-ads
+
+  - id: 40981       # Australian
+    source: openml
+    task: classification
+    name: australian
+
+  - id: 40983       # waveform-5000
+    source: openml
+    task: classification
+    name: waveform
+
+  - id: 40996       # magic-telescope
+    source: openml
+    task: classification
+    name: magic-telescope
+
+  - id: 41027       # jungle-chess
+    source: openml
+    task: classification
+    name: jungle-chess
+
+  - id: 41143       # Amazon employee access
+    source: openml
+    task: classification
+    name: amazon-employee
+
+  - id: 41145       # adult-census (<=50k)
+    source: openml
+    task: classification
+    name: adult
+
+  - id: 41156       # kick (car quality)
+    source: openml
+    task: classification
+    name: kick
+
+  - id: 41157       # bank-marketing
+    source: openml
+    task: classification
+    name: bank-marketing
+
+  - id: 41158       # jannis
+    source: openml
+    task: classification
+    name: jannis
+
+  - id: 41159       # MiniBooNE
+    source: openml
+    task: classification
+    name: miniboone
