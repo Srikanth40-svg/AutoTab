@@ -1,39 +1,32 @@
-# Python
-__pycache__/
-*.py[cod]
-*.so
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# IDE
-.vscode/
-.idea/
-
-# Jupyter
-.ipynb_checkpoints/
-
 # MLflow
 mlruns/
+mlflow.db
+
+# Models
+*.pkl
+*.joblib
+
+# Artifacts
+artifacts/
+
+# CatBoost
+catboost_info/
+
+# Python packaging
+*.egg-info/
 
 # Cache
 .cache/
+__pycache__/
+
+# Reports
+*.html
+
+# Generated Images
+*.png
+
+# Benchmark outputs
+*.csv
 
 # Logs
 *.log
-
-# OS
-Thumbs.db
-.DS_Store
-
-# Models
-models/
-
-# Data
-data/raw/
-data/processed/
-
-# Benchmark results
-benchmark/results/
